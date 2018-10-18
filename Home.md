@@ -6,7 +6,7 @@ Wiki for collating relevant issues / fragments / resources (in first instance) t
 
 Very much WIP...
 
-[[Online Editing Environments]]
+[[Online Code Editor Environments]]
 
 [[Online Notebook Environments]]
 
