@@ -1,3 +1,14 @@
+Wiki for collating relevant issues / fragments / resources (in first instance) that relate to the OU/Institute of Coding *infrastructure*  Theme 1, Sub-Theme 3, IoC Modular Curriculum, WP1.2 Degree Programmes:
+
+> This work package will also look into technological infrastructure that can facilitate the delivery of practical skills in the various key areas, essential for learners becoming ‘industrially ready’, like online coding environments that support pair programming, acquiring, using and managing big data sets, and container-based environments for safe cybersecurity teaching. 
+
+ 
+
+WP1.2 Degree Programmes 
+
+[Institute of Coding at the OU](https://instituteofcoding.open.ac.uk/)
+
+
 Very much WIP...
 
 [[Online Editing Environments]]
