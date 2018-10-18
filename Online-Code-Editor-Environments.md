@@ -1,4 +1,4 @@
-Browser based environments to support live code editing and execution (not notebook environments), either as an "industry standard" open source environment or in a particularly educational context:
+Browser based environments to support live code editing and execution (IDE rather than notebook style environments), either as an "industry standard" open source environment or in a particularly educational context:
 
 - [repl.it](https://repl.it/)
 - [Code Anywhere](https://codeanywhere.com/)
