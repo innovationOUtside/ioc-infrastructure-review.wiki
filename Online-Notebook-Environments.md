@@ -8,3 +8,9 @@ Several online workbench environments provide access to notebook interfaces:
 - [CoCalc](https://cocalc.com/)
 - [Kaggle Kernels](https://www.kaggle.com/kernels)
 - [ZEPL](https://www.zepl.com/)
+
+
+### Desktop / Electron App notebook environments
+
+- [Stencila](https://stenci.la/)
+- [nteract](https://nteract.io/desktop)
