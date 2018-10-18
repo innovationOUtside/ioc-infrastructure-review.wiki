@@ -8,4 +8,6 @@ What properties are desirable in online code editing environments in an educatio
 - ability to collaboratively edit documents (group activity, peer support, tutor support);
 - ability to chat around a document (text chat, audio chat, video chat);
 - ability to version control / track changes in a document and recover previous versions;
-- ability to save a history of actions or programme outputs for later review.
+- ability to save a history of actions or programme outputs for later review;
+- ability to set and automatically test programming exercises;
+- ability to distribute and collect assignments;
