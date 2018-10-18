@@ -6,4 +6,7 @@ Very much WIP...
 
 [[Collaborative Editing]]
 
+[[Virtual Environments for Education]]
+
+[[Jupyter in Education]]
 
