@@ -1,3 +1,5 @@
+Notebooks environments are increasingly used to provide a literate programming style user interface that is particularly well suited for representing linear scripts, such as data analysis scripts or certain devops processes. (Traditional online file based text/code editors/IDEs for developing more complex programmes are considered separately.)
+
 Several online workbench environments provide access to notebook interfaces:
 
 - [Azure Notebooks](https://notebooks.azure.com)
