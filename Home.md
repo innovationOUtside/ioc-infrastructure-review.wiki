@@ -16,4 +16,4 @@ Very much WIP...
 
 [[Jupyter in Education]]
 
-[[Programming Education at A Distance]]
+[[Coding Education at A Distance]]
