@@ -10,6 +10,8 @@ Very much WIP...
 - [[Online Code Editor Environments]]
 - [[Online Notebook Environments]]
 
+[[Technical Infrastructure]]
+
 [[Collaborative Editing]]
 
 [[Virtual Environments for Education]]
