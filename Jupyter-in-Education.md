@@ -7,7 +7,7 @@ Resources relevant to deploying Jupyter environments in an educational (teaching
 - [Zero to JupyterHub with Kubernetes](https://zero-to-jupyterhub.readthedocs.io/en/stable/)
 - [Deploying JupyterHub with Kubernetes on OpenStack](https://blog.jupyter.org/how-to-deploy-jupyterhub-with-kubernetes-on-openstack-f8f6120d4b1)
 - [On-demand Notebooks with JupyterHub, Jupyter Enterprise Gateway and Kubernetes](https://blog.jupyter.org/on-demand-notebooks-with-jupyterhub-jupyter-enterprise-gateway-and-kubernetes-e8e423695cbf)
-- [Jupyterhub/nbgrader implementation](https://github.com/jupyterhub/jupyterhub-deploy-teaching)
+- [Jupyterhub/nbgrader reference implementation](https://github.com/jupyterhub/jupyterhub-deploy-teaching)
 
 ### Assignment handling and automated assessment
 
