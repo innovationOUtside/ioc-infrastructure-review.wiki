@@ -11,6 +11,7 @@ Very much WIP...
 - [[Online Notebook Environments]]
 
 [[Technical Infrastructure]]
+- [[Deployment Guides]]
 
 [[Collaborative Editing]]
 
