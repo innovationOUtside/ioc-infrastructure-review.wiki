@@ -18,7 +18,7 @@ Very much WIP...
 [[Virtual Environments for Education]]
 
 Notebook Environments:
-- [[Review]]
+- [[Notebook Environments Review]]
 - [[Jupyter in Education]]
 
 [[Coding Education at A Distance]]
