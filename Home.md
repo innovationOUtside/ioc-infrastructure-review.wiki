@@ -7,6 +7,7 @@ Wiki for collating relevant issues / fragments / resources (in first instance) t
 Very much WIP...
 
 [[Educational Coding Environments]]
+- [[Code Tutors / Visualisers]]
 - [[Online Code Editor Environments]]
 - [[Online Notebook Environments]]
 
