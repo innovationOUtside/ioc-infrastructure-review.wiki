@@ -20,7 +20,7 @@ Very much WIP...
 Notebook Environments:
 - [[Notebook Environments Review]]
 - [[Jupyter in Education]]
-- [[Example Jupyter Deployments]]
+  - [[Example Jupyter Deployments]]
 
 [[Coding Education at A Distance]]
 
