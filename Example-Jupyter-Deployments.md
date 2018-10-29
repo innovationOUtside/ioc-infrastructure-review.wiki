@@ -1,0 +1,2 @@
+- [Noteable, Edina / University of Edinburgh](https://noteable.edina.ac.uk/)
+- [Leibniz Institute for the Social Sciences](https://notebooks.gesis.org/) Open Research Computing (ORC) Environment ([repo](https://github.com/gesiscss/orc))
