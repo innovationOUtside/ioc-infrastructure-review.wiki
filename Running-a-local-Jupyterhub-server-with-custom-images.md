@@ -44,7 +44,7 @@ CMD ["jupyterhub-singleuser"]
   - `c.DockerSpawner.image = 'ioc/demojhcontainer'`
   - the container should really be tagged, so eg you can track/call on images with different Jupyterhub versions
  
-- this didn't work out of the can for me; via https://github.com/jupyterhub/dockerspawner/issues/198#issuecomment-404412344 the following seemed to help:
+- running `jupyterhub` with the above config didn't work out of the can for me; via https://github.com/jupyterhub/dockerspawner/issues/198#issuecomment-404412344 the following seemed to help:
 
 ```
 from jupyter_client.localinterfaces import public_ips
