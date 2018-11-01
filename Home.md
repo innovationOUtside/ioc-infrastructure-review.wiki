@@ -22,6 +22,7 @@ Notebook Environments:
 - [[Notebook Environments Review]]
 - [[Jupyter in Education]]
   - [[Example Jupyter Deployments]]
+  - [[OU Jupyter deployment experiments]]
 
 [[Coding Education at A Distance]]
 
