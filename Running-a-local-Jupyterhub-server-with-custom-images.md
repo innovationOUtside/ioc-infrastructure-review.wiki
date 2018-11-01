@@ -70,4 +70,8 @@ c.DockerSpawner.remove = True
   - `c.JupyterHub.authenticator_class = 'dummyauthenticator.DummyAuthenticator'`
   - optionally, add the same password for any username: `c.DummyAuthenticator.password = "PA$$WORD"`
 
+- alternatively, to run the notebook as a temporary "disposable" notebook server, use the `tmpauthenticator`:
+  - `pip3 install jupyterhub-tmpauthenticator`
+  - `c.JupyterHub.authenticator_class = 'tmpauthenticator.TmpAuthenticator'`
+
 See also: [[Running Jupyterhub with user selected Docker containers]]
