@@ -58,6 +58,7 @@ ip = public_ips()[0]
 c.JupyterHub.hub_ip = ip
 c.DockerSpawner.host_homedir_format_string = "/home/{username}/jupyterhub"
 
+#TH: I'm not sure what these do? When is what removed?
 c.DockerSpawner.remove_containers = True
 c.DockerSpawner.remove = True
 ```
