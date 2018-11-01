@@ -65,4 +65,9 @@ c.DockerSpawner.remove = True
 
 - you should now be able to run `jupyterhub` in the dir containing the `jupyterhub_config.py` file. The container that is launched will be the container identified by the `c.DockerSpawner.image` parameter.
 
+- login can be simplified to allow any username to login to the server without any password by using the dummy authenticator:
+  - `pip3 install jupyterhub-dummyauthenticator`
+  - `c.JupyterHub.authenticator_class = 'dummyauthenticator.DummyAuthenticator'`
+  - optionally, add the same password for any username: `c.DummyAuthenticator.password = "PA$$WORD"`
+
 See also: [[Running Jupyterhub with user selected Docker containers]]
