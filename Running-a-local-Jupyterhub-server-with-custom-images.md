@@ -32,7 +32,7 @@ RUN pip3 install \
 
 #I'm not sure if we can go even more minimal, though insecure, by commenting out the non-root user?
 #eg I'm not sure if `jupyterhub-singleuser` would need modifying with --allow-root somehow?
-# Though we probably need to use a modified start command to allow-root ?
+
 # create a user, since we don't want to run as root
 RUN useradd -m $NBUSER
 ENV HOME=/home/$NBUSER
