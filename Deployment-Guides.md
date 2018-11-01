@@ -9,3 +9,8 @@ Recipes for deploying Jupyter installations:
   - [Installing JupyterHub on Amazon AWS](http://labs.edina.ac.uk/blog/ben-butchart/installing-jupyterhub-amazon-aws)
   - [Running Jupyter notebooks on AWS](https://www.guru99.com/jupyter-notebook-aws-docker.html)
 - IBM [Fabric for Deep Learning](https://github.com/IBM/FfDL) (FfDL, pronounced *fiddle*): *a Deep Learning Platform offering TensorFlow, Caffe, PyTorch etc. as a Service on Kubernetes, fronted by Jupyter notebooks*
+
+
+TH:
+
+- [Running a local Jupyterhub server with custom images]
