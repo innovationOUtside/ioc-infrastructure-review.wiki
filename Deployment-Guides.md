@@ -13,4 +13,4 @@ Recipes for deploying Jupyter installations:
 
 TH:
 
-- [Running a local Jupyterhub server with custom images]
+- [[Running a local Jupyterhub server with custom images]]
