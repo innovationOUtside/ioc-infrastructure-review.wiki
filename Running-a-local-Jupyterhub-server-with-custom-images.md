@@ -14,7 +14,12 @@ jupyterhub --version
 
 ```
 - via https://github.com/jupyterhub/dockerspawner#dockerspawner, minimal container:
-
+  - the following minimal python package requirements:
+    1. Python >= 3.4
+    2. JupyterHub
+    3. Jupyter notebook
+    4. `CMD` launches `jupyterhub-singleuser` OR the `c.Spawner.cmd` configuration sets the start command.
+  - TO DO: how do we launch one or more additional services (eg a database server) over and above `jupyterhub-singleuser` ? Can we run `jupyterhub-singleuser` as part of, or alongside, a `supervisord` call? (eg [Running Multiple Services, such as Jupyter Notebooks and a Postgres Database, in a Single Docker Container](https://blog.ouseful.info/2018/09/12/fragment-running-multiple-services-in-a-single-docker-container/)).
 ```
 ARG JUPYTERHUBVERSION=0.9.4
 ARG NBUSER=jovyan
