@@ -37,7 +37,7 @@ USER $NBUSER
 CMD ["jupyterhub-singleuser"]
 ```
 
-- build the container: ```docker build --build-arg JUPYTERHUBVERSION=0.9.3 -t ioc/demojhcontainer .`
+- build the container: `docker build --build-arg JUPYTERHUBVERSION=0.9.3 -t ioc/demojhcontainer .`
 
 - edit up the `jupyterhub_config.py` file:
   - `c.JupyterHub.spawner_class = 'dockerspawner.DockerSpawner'`
