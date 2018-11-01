@@ -39,7 +39,7 @@ CMD ["jupyterhub-singleuser"]
 
 - build the container: `docker build --build-arg JUPYTERHUBVERSION=0.9.3 -t ioc/demojhcontainer .`
 
-- edit up the `jupyterhub_config.py` file:
+- edit the `jupyterhub_config.py` file:
   - `c.JupyterHub.spawner_class = 'dockerspawner.DockerSpawner'`
   - `c.DockerSpawner.image = 'ioc/demojhcontainer'`
   - the container should really be tagged, so eg you can track/call on images with different Jupyterhub versions
