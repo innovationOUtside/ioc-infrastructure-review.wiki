@@ -1,11 +1,11 @@
 Examples of deployments of various bits of notebook infrastructure, etc
 
-## Binderhub
+### Binderhub
 - [MyBinder](https://mybinder.org/)
 - [pangeo Binder](http://binder.pangeo.io/)
 
-## Jupyterhub
+### Jupyterhub
 - [pangeo Jupyterhub](http://pangeo.pydata.org/hub/login)
 
-## Providers
+### Providers
 - [pangeo deployments](https://pangeo.io/deployments.html)
