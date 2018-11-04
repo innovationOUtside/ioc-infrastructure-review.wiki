@@ -11,6 +11,12 @@ Recipes for deploying Jupyter installations:
   - [Running Jupyter notebooks on AWS](https://www.guru99.com/jupyter-notebook-aws-docker.html)
 - IBM [Fabric for Deep Learning](https://github.com/IBM/FfDL) (FfDL, pronounced *fiddle*): *a Deep Learning Platform offering TensorFlow, Caffe, PyTorch etc. as a Service on Kubernetes, fronted by Jupyter notebooks*
 
+| Deployment  | Size  | Examples  |
+|---|---|---|
+| [Zero to JupyterHub with Kubernetes](https://zero-to-jupyterhub.readthedocs.io/en/stable/)  | Large (100s+)  |   |
+| [The Littlest JupyterHub](https://the-littlest-jupyterhub.readthedocs.io/en/latest/index.html)  | Small (10s)  |   |
+|  [Deploying a Containerized Jupyterhub Server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/) |  Medium (100s) |   |
+
 
 TH:
 
