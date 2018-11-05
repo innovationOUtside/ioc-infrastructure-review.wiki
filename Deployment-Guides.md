@@ -11,6 +11,7 @@ Recipes for deploying Jupyter installations:
   - [Installing JupyterHub on Amazon AWS](http://labs.edina.ac.uk/blog/ben-butchart/installing-jupyterhub-amazon-aws)
   - [Running Jupyter notebooks on AWS](https://www.guru99.com/jupyter-notebook-aws-docker.html)
 - IBM [Fabric for Deep Learning](https://github.com/IBM/FfDL) (FfDL, pronounced *fiddle*): *a Deep Learning Platform offering TensorFlow, Caffe, PyTorch etc. as a Service on Kubernetes, fronted by Jupyter notebooks*
+- [How to Setup Your JupyterLab Project Environment](https://towardsdatascience.com/how-to-setup-your-jupyterlab-project-environment-74909dade29b): simple, single web page app configurator to help set up a personal JupyterLab environment running on a local machine with docker installed. Reuses a third party container, allows user to define a login password and local host port the service should run; local environment files shared from a directory on host mounted into the container. The configurator generates a simple script to build and launch the container with the relevant settings (the configurator can also optionally set to download and install docker). This is a simple, but powerful, idea. It should be possible to create a simple variant of the configurator that allows you to select different base containers, for example, or perhaps use repo2docker or similar to build the image from a repo.
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
