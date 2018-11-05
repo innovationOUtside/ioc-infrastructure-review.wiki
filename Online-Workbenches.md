@@ -1,4 +1,4 @@
-Notebook environments are increasingly used to provide a literate programming style user interface that is particularly well suited for representing linear scripts, such as data analysis scripts or certain devops processes. (Traditional online file based text/code editors/IDEs for developing more complex programmes are considered separately.)
+Online workbenches that inccorporate notebook environments are increasingly used to provide a literate programming style user interface that is particularly well suited for representing linear scripts, such as data analysis scripts or certain devops processes. (Traditional online file based text/code editors/IDEs for developing more complex programmes are considered separately.)
 
 Several online workbench environments provide access to notebook interfaces:
 
@@ -8,6 +8,7 @@ Several online workbench environments provide access to notebook interfaces:
 - [CoCalc](https://cocalc.com/)
 - [Kaggle Kernels](https://www.kaggle.com/kernels)
 - [ZEPL](https://www.zepl.com/)
+- [Code Ocean](https://codeocean.com/)
 
 
 ### Desktop / Electron App notebook environments
