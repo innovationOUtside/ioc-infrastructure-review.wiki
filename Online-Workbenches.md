@@ -9,6 +9,7 @@ Several online workbench environments provide access to notebook interfaces:
 - [Kaggle Kernels](https://www.kaggle.com/kernels)
 - [ZEPL](https://www.zepl.com/)
 - [Code Ocean](https://codeocean.com/)
+- [DataBricks](https://databricks.com/try-databricks) (Community edition - free version for individuals in education)
 
 
 ### Desktop / Electron App notebook environments
