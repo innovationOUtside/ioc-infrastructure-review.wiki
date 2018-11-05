@@ -9,7 +9,7 @@ Very much WIP...
 [[Educational Coding Environments]]
 - [[Code Tutors / Visualisers]]
 - [[Online Code Editor Environments]]
-- [[Online Notebook Environments]]
+- [[Online Workbenches]]
 
 [[Technical Infrastructure]]
 - [[Deployments]]
