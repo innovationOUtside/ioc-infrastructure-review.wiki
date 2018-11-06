@@ -1,8 +1,8 @@
 Recipes for deploying Jupyter installations:
 
 - [The Littlest JupyterHub](https://the-littlest-jupyterhub.readthedocs.io/en/latest/index.html)
-- [Zero to JupyterHub with Kubernetes](https://zero-to-jupyterhub.readthedocs.io/en/stable/)
-- [Deploying JupyterHub with Kubernetes on OpenStack](https://blog.jupyter.org/how-to-deploy-jupyterhub-with-kubernetes-on-openstack-f8f6120d4b1)
+- [Zero to JupyterHub with Kubernetes](https://zero-to-jupyterhub.readthedocs.io/en/stable/): an official documentation guide to deploying Jupyterhub on Kubernetes using Google Cloud Engine (GKE), Microsoft Azure Container Service (AKS), Amazon Web Services (AWS) or Red Hat OpenShift.
+- [Deploying JupyterHub with Kubernetes on OpenStack](https://blog.jupyter.org/how-to-deploy-jupyterhub-with-kubernetes-on-openstack-f8f6120d4b1): a tutorial on the official Jupyter blog;
 - [On-demand Notebooks with JupyterHub, Jupyter Enterprise Gateway and Kubernetes](https://blog.jupyter.org/on-demand-notebooks-with-jupyterhub-jupyter-enterprise-gateway-and-kubernetes-e8e423695cbf)
 - [Deploying a Containerized Jupyterhub Server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/) (as deployed at the *University of Versailles*)
 - [Jupyterhub/nbgrader reference implementation](https://github.com/jupyterhub/jupyterhub-deploy-teaching)  [*incomplete*... you still need to "just know" how to complete some of the admin steps...]
