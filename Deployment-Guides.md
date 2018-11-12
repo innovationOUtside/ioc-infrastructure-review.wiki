@@ -15,6 +15,7 @@ Recipes for deploying Jupyter installations:
 - [`Carme`](https://carme.ai/): an emerging framework for creating *"Jupyter and Container centric data science workflows for building AI applications"*. The framework includes helpers for launching Jupyterhub, and the Carme framework, using various cloud providers:
   - [Creating Jupyterhub on Google Cloud Platform (GCP)](https://carme.ai/blog/installing-jupyterhub-gcp/)
   - [Creating Jupyterhub on Azure with Cloud Shell](https://carme.ai/blog/installing-jupyterhub-azure-cloudshell/)
+- [Personal Jupyterhub deployment with GPU-supporting Base Containers](https://negativesign.com/blog/2018/11/11/docker-and-jupyterhub-for-deep-learning/)
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
