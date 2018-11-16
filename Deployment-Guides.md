@@ -17,6 +17,7 @@ Recipes for deploying Jupyter installations:
   - [Creating Jupyterhub on Google Cloud Platform (GCP)](https://carme.ai/blog/installing-jupyterhub-gcp/)
   - [Creating Jupyterhub on Azure with Cloud Shell](https://carme.ai/blog/installing-jupyterhub-azure-cloudshell/)
 - [Personal Jupyterhub deployment with GPU-supporting Base Containers](https://negativesign.com/blog/2018/11/11/docker-and-jupyterhub-for-deep-learning/)
+- [Jupyterhub w/ Postgres backend running in Docker](https://github.com/PHI-Toolkit/jupyterhub-deploy-docker-localhost): setup includes domain name mapping; config settings to manage tmp_authenticator, dummy_authenticator (default), github_authenticator
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
