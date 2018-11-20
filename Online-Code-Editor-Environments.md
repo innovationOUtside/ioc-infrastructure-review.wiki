@@ -16,6 +16,9 @@ Online IDEs:
 
 - [Condenvy](https://codenvy.com/)
 
+Online Collaborative / Discussion Environments:
+
+- [Piazza](https://piazza.com/)
 
 Assessment handling:
 
