@@ -32,7 +32,7 @@ Really need a column for Auth? GPU support? Organisation?
 |  [CRIStAL-PADR/jupyterhub-template](https://github.com/CRIStAL-PADR/jupyterhub-template) | JupyterHub  |   |   |  Manual | AWS EC2  |   | Feb 18 |
 |  [brockpalen/tf-jupyterhub](https://github.com/brockpalen/tf-jupyterhub) |   |   |   |  Terraform | Kubernetes  |  University of Michigan | Jan 18 |
 |  [FeherBalazs/text-analytics-service](https://github.com/FeherBalazs/text-analytics-service) | Notebook+[JupyterKernelGateway,Flask]  |   | Microservice  |   | CloudFoundry  |   | Dec 17 |
-|  [](https://github.com/EdwardJKim/jupyterhub-accy-openstack) | JupyterHub  |  |Course  | Ansible  | OpenStack   |  ACCY 570 & 571, University of Illinois; hub server is both a NFS server (to serve user's home directories) and the JupyterHub server; auth via Shibboleth handshake | Oct 17 |
+|  [EdwardJKim/jupyterhub-accy-openstack](https://github.com/EdwardJKim/jupyterhub-accy-openstack) | JupyterHub  |  |Course  | Ansible  | OpenStack   |  ACCY 570 & 571, University of Illinois; hub server is both a NFS server (to serve user's home directories) and the JupyterHub server; auth via Shibboleth handshake | Oct 17 |
 |  [jenkstom/ansible-jupyterhub](https://github.com/jenkstom/ansible-jupyterhub) |  JupyterHub |  | | Ansible  | Digital Ocean  |  | Jun 18 |
 |  [deebuls/vagrant_ansible_jupyterhub](https://github.com/deebuls/vagrant_ansible_jupyterhub) | JupyterHub+nbgrader  |   |   |  vagrant+Ansible |   |   | Sep 18 |
 |  [andrewrothstein/ansible-jupyter-supervisord](https://github.com/andrewrothstein/ansible-jupyter-supervisord) |  Notebook+supervisord |  | | Ansible  |   |   | Jan 18 |
