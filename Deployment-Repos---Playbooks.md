@@ -1,4 +1,4 @@
-Should really automaet lots of this from Github API
+Should really automate lots of this from search on Github API.
 
 Really need a column for Auth? GPU support? Organisation?
 
