@@ -40,7 +40,7 @@ Maybe also a table for configurators, eg [lean-data-science/jupyterlab-configura
 |  [andrewrothstein/ansible-jupyter-supervisord](https://github.com/andrewrothstein/ansible-jupyter-supervisord) |  Notebook+supervisord |  | | Ansible  |   |   | Jan 18 |
 |  [UMD-DCIC/jupyterhub-ansible](https://github.com/UMD-DCIC/jupyterhub-ansible) | JupyterHub  | |  |  Ansible   |   | UMD-DCIC ; uses LDAP | Feb 18 |
 |  [cbertinato/ansible-jupyterhub](https://github.com/cbertinato/ansible-jupyterhub) | JupyterHub  |   |   |  Ansible |  |  | Nov 18 |
-|  [nuitrcs/ansible-jupyterhub](https://github.com/nuitrcs/ansible-jupyterhub) |  JupyterHub  |   |   | Ansible  |   | Jupyterhub setup for workshops  | Nov 18 |
+|  [nuitrcs/ansible-jupyterhub](https://github.com/nuitrcs/ansible-jupyterhub) |  JupyterHub  |   | Workshops  | Ansible  |   | Jupyterhub setup for workshops  | Nov 18 |
 |  [CyVerse-Ansible/ansible-jupyterhub](https://github.com/CyVerse-Ansible/ansible-jupyterhub) | JupyetrHib+Cyverse_auth+docker  |   |   |   |   |   | Jul 18 |
 |  [packer-jupyternotebook](https://github.com/NeCTAR-RC/packer-jupyternotebook) | Notebook  |   |   |  Packer+Ansible | OpenStack  |  NeCTAR Research Cloud environment ; requires QEMU| May 18 |
 |  [davidedelvento/ansible-jupyterextension](https://github.com/davidedelvento/ansible-jupyterextension) |   |  extensions-management |   |  Ansible |   | ansible role to install, remove or update Jupyter nbextensions, serverextensions and bundlerextensions  | Sep 17 |
