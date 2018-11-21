@@ -2,6 +2,8 @@ Should really automate lots of this from search on Github API.
 
 Really need a column for Auth? GPU support? Organisation? Also distinguish between proxy (nginx or Traefik. At least one of below was Traefik, I think, but I didn't record it...)
 
+Maybe also a table for configurators, eg [lean-data-science/jupyterlab-configuration](https://github.com/lean-data-science/jupyterlab-configuration), a simple form based UI to help generate config files.
+
 | Repo | Application | Desc  | Usecase  | Provisioner | Infrastructure | Notes | Latest Commit |
 |---|---|---|---|---|---|---|---|
 |  [jupyterhub/jupyterhub-deploy-docker](https://github.com/jupyterhub/jupyterhub-deploy-docker) | Jupyterhub  | Official reference deployment  |  Reference deployment |  Docker |   |   | Sep 18|
