@@ -1,6 +1,6 @@
 Should really automate lots of this from search on Github API.
 
-Really need a column for Auth? GPU support? Organisation?
+Really need a column for Auth? GPU support? Organisation? Also distinguish between proxy (nginx or Traefic. At least one of below was Traefic, I think, but I didn't record it...)
 
 | Repo | Application | Desc  | Usecase  | Provisioner | Infrastructure | Notes | Latest Commit |
 |---|---|---|---|---|---|---|---|
