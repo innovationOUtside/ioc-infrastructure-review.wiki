@@ -10,6 +10,7 @@ Very much WIP...
 - [[Code Tutors / Visualisers]]
 - [[Online Code Editor Environments]]
 - [[Online Workbenches]]
+- [[Automated Code Grading / Assessment]]
 
 [[Technical Infrastructure]]
 - [[Deployments]]
