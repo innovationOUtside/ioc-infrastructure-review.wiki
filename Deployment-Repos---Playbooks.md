@@ -16,8 +16,8 @@ Really need a column for Auth? GPU support? Organisation?
 |  [esa-esdl/jupyterhub-swarm](https://github.com/esa-esdl/jupyterhub-swarm) |  | |  Reference deployment  | Docker+Docker Swarm   |  |   | Nov 18 |
 |  [ProfessorKazarinoff/jupyterhub-engr114](https://github.com/ProfessorKazarinoff/jupyterhub-engr114) | JupyterHub+nginx+SSL |   |   | Manual | Digital Ocean | ENGR114 Winter 2018  | Nov 18 |
 |  [ProfessorKazarinoff/jupyterhub-svr](https://github.com/ProfessorKazarinoff/jupyterhub-svr) |  JupyterHub+nginx | |  Course  | Manual |  Digital Ocean |   | Nov 18|
-|  [DigiKlausur/jupyterhub-on-gcloud](https://github.com/DigiKlausur/jupyterhub-on-gcloud) |   |   |   | Manual  |  Google Cloud |   | Oct 18 |
-| [DigiKlausur/jupyterhub-on-kubernetes](https://github.com/DigiKlausur/jupyterhub-on-kubernetes)  |   |   |   | Kubernetes/manual  |  Google Cloud |   | Oct 18 |
+|  [DigiKlausur/jupyterhub-on-gcloud](https://github.com/DigiKlausur/jupyterhub-on-gcloud) | JupyterHub  |   |   | Manual  |  Google Cloud |   | Oct 18 |
+| [DigiKlausur/jupyterhub-on-kubernetes](https://github.com/DigiKlausur/jupyterhub-on-kubernetes)  | JupyterHub  |   |   | Kubernetes/manual  |  Google Cloud |   | Oct 18 |
 |  [ianblenke/docker-jupyterhub](https://github.com/ianblenke/docker-jupyterhub) | JupyterHub  | |  |  docker-compose |   |   Dockerized deployment on an IBM ppc64le or generic x86_64 docker engine host. | Sep 18 |
 |  [compbiocore/jupyterfleet](https://github.com/compbiocore/jupyterfleet) |   | |  | Jupyterfleet  | AWS   | Deploy and configure a group of AWS instances running Jupyter for teaching  | Sep 18 |
 |  [jupyter-on-openshift/poc-hub-singapore-ntu](https://github.com/jupyter-on-openshift/poc-hub-singapore-ntu) |  JupyterHub+LDAP | Teaching environment  | Proof of concept | Manual | OpenShift |   Proof of concept teaching environment; useful checklist of considerations  | Sep 18 |
