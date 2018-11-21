@@ -14,5 +14,5 @@ Several online workbench environments provide access to notebook interfaces:
 
 ### Desktop / Electron App notebook environments
 
-- [Stencila](https://stenci.la/)
+- [Stencila](https://stenci.la/) (also available as an HTML web service, eg via MyBinder)
 - [nteract](https://nteract.io/desktop)
