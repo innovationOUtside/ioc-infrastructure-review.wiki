@@ -46,5 +46,5 @@ Maybe also a table for configurators, eg [lean-data-science/jupyterlab-configura
 |  [davidedelvento/ansible-jupyterextension](https://github.com/davidedelvento/ansible-jupyterextension) |   |  extensions-management | extensions-management  |  Ansible |   | ansible role to install, remove or update Jupyter nbextensions, serverextensions and bundlerextensions  | Sep 17 |
 |  [yuvipanda/jupyterhub-singlenode-deploy](https://github.com/yuvipanda/jupyterhub-singlenode-deploy) |   JupyterHub+nginx  | |  | vagrant+Puppet  |   |   | Mar 17 |
 |  [RSE-Sheffield/jupyterhub-gridengine-sharc](https://github.com/RSE-Sheffield/jupyterhub-gridengine-sharc) |   JupyterHub |   |  Cluster deployment |  Puppet  |  | University of Sheffield's ShARC cluster; configuring JupyterHub for a Grid Engine HPC cluster so that JupyterHub can spawn and monitor a single-user Jupyter session per user on worker node(s) that satisfy user-specified resource requests| Oct 18 |
-|  [whlteXbread/GPU-Jupyterhub](https://github.com/whlteXbread/GPU-Jupyterhub) | JupyterHub+Tensorflow+Pytorch+Keras  |   |   | Docker  |   | GPU support  | Nov 18 |
+|  [FAU-DLM/GPU-Jupyterhub](https://github.com/FAU-DLM/GPU-Jupyterhub) | JupyterHub+Tensorflow+Pytorch+Keras  |   |   | Docker  |   | GPU support  | Nov 18 |
 |  []() |   |   |   |   |   |   | |
