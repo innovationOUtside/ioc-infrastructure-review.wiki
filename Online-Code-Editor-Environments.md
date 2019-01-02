@@ -21,6 +21,29 @@ Online Collaborative / Discussion Environments:
 - [Piazza](https://piazza.com/)
 
 
+Hosted Jupyter Notebooks:
+
+- Generic Environments
+  - [Azure Notebooks](https://notebooks.azure.com)
+  - [Google Colab](https://colab.research.google.com)
+- Research Publishing / Environments
+  - [CodeOcean](https://codeocean.com/)
+  - [Kogence](https://kogence.com/app/docs/JupyterNotebook)
+- DataSci Environments
+  - [Kyso](https://kyso.io/)
+  - [ModeAnalytics](https://modeanalytics.com/)
+  - [Quantopian](https://www.quantopian.com/)
+- Training / Education Environments
+  - [CoCalc](https://cocalc.com)
+  - [Rmotr](https://notebooks.rmotr.com)
+  - [DataQuest](https://www.dataquest.io/)
+
+Serverless / logging
+
+- [Comet.ml](https://www.comet.ml/)
+- [nuclio](https://github.com/nuclio/nuclio-jupyter)
+- [valohai](https://blog.valohai.com/run-jupyter-notebook-any-cloud-provider)
+
 Requires trial request:
 
 - [Codeboard](https://codeboard.io/)
