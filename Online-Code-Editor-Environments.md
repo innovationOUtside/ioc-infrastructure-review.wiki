@@ -29,10 +29,11 @@ Hosted Jupyter Notebooks:
 - Research Publishing / Environments
   - [CodeOcean](https://codeocean.com/)
   - [Kogence](https://kogence.com/app/docs/JupyterNotebook)
-- DataSci Environments
+- DataSci / ML Environments
   - [Kyso](https://kyso.io/)
   - [ModeAnalytics](https://modeanalytics.com/)
   - [Quantopian](https://www.quantopian.com/)
+  - [Paperspace](https://www.paperspace.com/] (PAYG)
 - Training / Education Environments
   - [CoCalc](https://cocalc.com)
   - [Rmotr](https://notebooks.rmotr.com)
