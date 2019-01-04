@@ -33,7 +33,7 @@ Hosted Jupyter Notebooks:
   - [Kyso](https://kyso.io/)
   - [ModeAnalytics](https://modeanalytics.com/)
   - [Quantopian](https://www.quantopian.com/)
-  - [Paperspace](https://www.paperspace.com/] (PAYG)
+  - [Paperspace](https://www.paperspace.com/) (PAYG)
 - Training / Education Environments
   - [CoCalc](https://cocalc.com)
   - [Rmotr](https://notebooks.rmotr.com)
