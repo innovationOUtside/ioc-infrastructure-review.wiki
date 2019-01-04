@@ -40,6 +40,7 @@ Online Collaborative / Discussion Environments:
   - [CoCalc](https://cocalc.com)
   - [Rmotr](https://notebooks.rmotr.com)
   - [DataQuest](https://www.dataquest.io/)
+  - [Kaggle](https://www.kaggle.com/)
 
 #### PAYG
 - [Paperspace](https://www.paperspace.com/) (PAYG)
