@@ -21,7 +21,9 @@ Online Collaborative / Discussion Environments:
 - [Piazza](https://piazza.com/)
 
 
-Hosted Jupyter Notebooks:
+### Hosted Jupyter Notebooks:
+
+#### With Free Plan
 
 - Generic Environments
   - [Azure Notebooks](https://notebooks.azure.com)
@@ -33,19 +35,24 @@ Hosted Jupyter Notebooks:
   - [Kyso](https://kyso.io/)
   - [ModeAnalytics](https://modeanalytics.com/)
   - [Quantopian](https://www.quantopian.com/)
-  - [Paperspace](https://www.paperspace.com/) (PAYG)
 - Training / Education Environments
   - [CoCalc](https://cocalc.com)
   - [Rmotr](https://notebooks.rmotr.com)
   - [DataQuest](https://www.dataquest.io/)
 
-Serverless / logging
+#### PAYG
+- [Paperspace](https://www.paperspace.com/) (PAYG)
+
+#### Commercial & Commercial Enterprise
+- **Coming soon?** [Noteable](https://noteable.edina.ac.uk/)
+
+### Serverless / logging
 
 - [Comet.ml](https://www.comet.ml/)
 - [nuclio](https://github.com/nuclio/nuclio-jupyter)
 - [valohai](https://blog.valohai.com/run-jupyter-notebook-any-cloud-provider)
 
-Requires trial request:
+### Requires trial request:
 
 - [Codeboard](https://codeboard.io/)
 - [Codio](https://codio.com/)
