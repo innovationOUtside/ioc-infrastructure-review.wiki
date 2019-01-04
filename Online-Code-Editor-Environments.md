@@ -28,6 +28,7 @@ Online Collaborative / Discussion Environments:
 - Generic Environments
   - [Azure Notebooks](https://notebooks.azure.com)
   - [Google Colab](https://colab.research.google.com)
+  - [Watson Studio Cloud](https://www.ibm.com/uk-en/marketplace/watson-studio)
 - Research Publishing / Environments
   - [CodeOcean](https://codeocean.com/)
   - [Kogence](https://kogence.com/app/docs/JupyterNotebook)
