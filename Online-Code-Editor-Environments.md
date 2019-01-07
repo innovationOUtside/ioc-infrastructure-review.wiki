@@ -39,7 +39,7 @@ Online Collaborative / Discussion Environments:
 - Training / Education Environments
   - [CoCalc](https://cocalc.com)
   - [Rmotr](https://notebooks.rmotr.com)
-  - [Gryd](https://gryd.us/)
+  - [Gryd](https://gryd.us/): includes course managament support, nbgrader etc ([course management docs](https://gryd.us/jupyter-notebooks-course-management/))
   - [DataQuest](https://www.dataquest.io/)
   - [Kaggle](https://www.kaggle.com/)
 
