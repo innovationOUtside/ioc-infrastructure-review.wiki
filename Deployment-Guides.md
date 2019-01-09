@@ -5,6 +5,7 @@ Recipes for deploying Jupyter installations:
 - [Deploying JupyterHub with Kubernetes on OpenStack](https://blog.jupyter.org/how-to-deploy-jupyterhub-with-kubernetes-on-openstack-f8f6120d4b1): a tutorial on the official Jupyter blog;
 - [On-demand Notebooks with JupyterHub, Jupyter Enterprise Gateway and Kubernetes](https://blog.jupyter.org/on-demand-notebooks-with-jupyterhub-jupyter-enterprise-gateway-and-kubernetes-e8e423695cbf) (tutorial on official Jupyter blog)
 - [Deploying a Containerized Jupyterhub Server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/) (as deployed at the *University of Versailles*): uses Docker Compose to assemble a Traefic reverse proxy container, a Jupyterhub container runner dockerspawner and oauthenticator, a custom JupyterLab container, and docker volumes to persist user state
+- [Installing Jupyterhub on Digital Ocean](https://pythonforundergradengineers.com/installing-jupyter-hub.html): walkthrough of a deployment developed for courses at a community college in the Pacific Northwest;
 - [Jupyterhub/nbgrader reference implementation](https://github.com/jupyterhub/jupyterhub-deploy-teaching)  [*incomplete*... you still need to "just know" how to complete some of the admin steps...]
 - [Run Jupyter Notebook behind a nginx reverse proxy subpath](https://nathan.vertile.com/blog/2017/12/07/run-jupyter-notebook-behind-a-nginx-reverse-proxy-subpath/) *(when I tried this, the original login did not seem to appear down the path? Running at `/` base level rather than down the `/groot` path did work okay*)
 - AWS
