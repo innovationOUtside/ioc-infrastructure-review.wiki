@@ -2,7 +2,7 @@ Examples of deployments of various bits of notebook infrastructure, etc
 
 ### Binderhub
 - [MyBinder](https://mybinder.org/)
-- [pangeo Binder](http://binder.pangeo.io/)
+- [pangeo Binder](http://binder.pangeo.io/) (There's also a write up here: [Pangeo meets Binder](https://medium.com/pangeo/pangeo-meets-binder-2ea923feb34f))
 - [GESIS Binder - Leibniz Institute for the Social Sciences](https://notebooks.gesis.org/binder/)
 
 ### Jupyterhub
