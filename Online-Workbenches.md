@@ -12,6 +12,17 @@ Several online workbench environments provide access to notebook interfaces:
 - [DataBricks](https://databricks.com/try-databricks) (Community edition - free version for individuals in education)
 
 
+Data Science workbenches w/ notebook integration
+- [notebooks.ai](https://notebooks.ai/)
+- [Gryd](https://gryd.us/)
+- Paperspace](https://www.paperspace.com/)
+
+Workbench repos / Jupyterhub Integration
+
+- [Datalab](https://github.com/michaelchanwahyan/datalab)
+- [nbgallery](https://github.com/nbgallery)
+
+
 ### Desktop / Electron App notebook environments
 
 - [Stencila](https://stenci.la/) (also available as an HTML web service, eg via MyBinder)
