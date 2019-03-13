@@ -7,15 +7,15 @@ Several online workbench environments provide access to notebook interfaces:
 - [IBM Watson Studio](https://www.ibm.com/uk-en/marketplace/watson-studio)
 - [CoCalc](https://cocalc.com/)
 - [Kaggle Kernels](https://www.kaggle.com/kernels)
-- [ZEPL](https://www.zepl.com/)
 - [Code Ocean](https://codeocean.com/)
 - [DataBricks](https://databricks.com/try-databricks) (Community edition - free version for individuals in education)
 
 
 Data Science workbenches w/ notebook integration
+- [ZEPL](https://www.zepl.com/)
 - [notebooks.ai](https://notebooks.ai/)
 - [Gryd](https://gryd.us/)
-- Paperspace](https://www.paperspace.com/)
+- [Paperspace](https://www.paperspace.com/)
 
 Workbench repos / Jupyterhub Integration
 
