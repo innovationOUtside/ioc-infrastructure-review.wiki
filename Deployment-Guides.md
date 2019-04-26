@@ -23,6 +23,7 @@ Recipes for deploying Jupyter installations:
 - [Jupyterhub w/ Postgres backend running in Docker](https://github.com/PHI-Toolkit/jupyterhub-deploy-docker-localhost): setup includes domain name mapping; config settings to manage tmp_authenticator, dummy_authenticator (default), github_authenticator
 - [Jupyter in a single Docker container, reference deployment](https://github.com/IzODA/jupyterhub): (Runs the JupyterHub components in a Docker container on the host, Uses DockerSpawner to spawn single-user nb2kg Jupyter Notebook servers in separate Docker containers on the same host, Persists JupyterHub data in a Docker volume on the host, Persists user notebook directories in Docker volumes on the host, Uses LDAPAuthenticator to authenticate users)
 - [add SSL with Let's Encrypt](https://janakiev.com/blog/jupyter-notebook-server/) to the mix...
+- [JupyterHub on Hadoop](https://jcrist.github.io/jupyterhub-on-hadoop/index.html)
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
