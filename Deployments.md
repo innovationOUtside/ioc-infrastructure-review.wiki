@@ -8,5 +8,7 @@ Examples of deployments of various bits of notebook infrastructure, etc
 ### Jupyterhub
 - [pangeo Jupyterhub](http://pangeo.pydata.org/hub/login): *access granted by membership of the pangeo-data GitHub organization*
 
+See also this [gallery of JupyterHub deployments](https://github.com/jupyterhub/jupyterhub/blob/1.0.0b2/docs/source/gallery-jhub-deployments.md).
+
 ### Providers
 - [pangeo deployments](https://pangeo.io/deployments.html)
