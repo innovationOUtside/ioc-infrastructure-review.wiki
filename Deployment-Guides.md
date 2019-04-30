@@ -24,6 +24,8 @@ Recipes for deploying Jupyter installations:
 - [Jupyter in a single Docker container, reference deployment](https://github.com/IzODA/jupyterhub): (Runs the JupyterHub components in a Docker container on the host, Uses DockerSpawner to spawn single-user nb2kg Jupyter Notebook servers in separate Docker containers on the same host, Persists JupyterHub data in a Docker volume on the host, Persists user notebook directories in Docker volumes on the host, Uses LDAPAuthenticator to authenticate users)
 - [add SSL with Let's Encrypt](https://janakiev.com/blog/jupyter-notebook-server/) to the mix...
 - [JupyterHub on Hadoop](https://jcrist.github.io/jupyterhub-on-hadoop/index.html)
+- [JupyterHub on Google Cloud](https://docs.google.com/presentation/d/1ELYepgptS7LcpBwjrotPRcQENr_WlxX0eQaBvzZonxs/edit)
+
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
