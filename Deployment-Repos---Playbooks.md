@@ -8,7 +8,7 @@ Maybe also a table for configurators, eg [lean-data-science/jupyterlab-configura
 |---|---|---|---|---|---|---|---|
 |  [jupyterhub/jupyterhub-deploy-docker](https://github.com/jupyterhub/jupyterhub-deploy-docker) | Jupyterhub  | Official reference deployment  |  Reference deployment |  Docker |   |   | Sep 18|
 | [jupyterhub/zero-to-jupyterhub-k8s](https://github.com/jupyterhub/zero-to-jupyterhub-k8s)  | JupyterHub  | Official reference deployment  | Reference deployment  |  Kubernetes/Helm |   |   | Nov 18 |
-|  [jupyterhub/jupyterhub-deploy-teaching](https://github.com/jupyterhub/jupyterhub-deploy-teaching) |  Notebook+nbgrader+nginx | Reference deployment of JupyterHub and nbgrader on a single server  | Reference deployment  |  Ansible |   |  Use (optionally) https://letsencrypt.org/ for generating SSL certificates | Jan 18 |
+|  [jupyterhub/jupyterhub-deploy-teaching](https://github.com/jupyterhub/jupyterhub-deploy-teaching)  (but issues? [here](https://mechmotum.github.io/blog/jupyter-winter-2019.html))|  Notebook+nbgrader+nginx | Reference deployment of JupyterHub and nbgrader on a single server  | Reference deployment  |  Ansible |   |  Use (optionally) https://letsencrypt.org/ for generating SSL certificates | Jan 18 |
 |  [NERSC/jupyterhub-deploy](https://github.com/NERSC/jupyterhub-deploy) | JupyterHub  |   |   |  Docker |   | including auth and spawner modules  | Nov 18|
 |  [1and1/debianized-jupyterhub](https://github.com/1and1/debianized-jupyterhub) |  JupyterHub | | Debian packaging |  Docker |   | Debian packaging of JupyterHub | Nov 18 |
 |  [pl31/heroku-jupyter](https://github.com/pl31/heroku-jupyter) | Notebook |   | Course  | Manual  | Heroku; CloudFoundry  |   | Mar 18 |
