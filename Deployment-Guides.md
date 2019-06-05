@@ -1,5 +1,6 @@
 Recipes for deploying Jupyter installations:
 
+- [Reference deployment of JupyterHub with docker](https://github.com/jupyterhub/jupyterhub-deploy-docker): runs JupyterHub components in a Docker container on host; OAuthenticator and GitHub OAuth to authenticate users; DockerSpawner to spawn single-user Jupyter Notebook servers in separate Docker containers on same host; persists JupyterHub data in a Docker volume on the host and user notebook directories in Docker volumes on host.
 - [The Littlest JupyterHub](https://the-littlest-jupyterhub.readthedocs.io/en/latest/index.html)
 - [Zero to JupyterHub with Kubernetes](https://zero-to-jupyterhub.readthedocs.io/en/stable/): an official documentation guide to deploying Jupyterhub on Kubernetes using Google Cloud Engine (GKE), Microsoft Azure Container Service (AKS), Amazon Web Services (AWS) or Red Hat OpenShift.
 - [Deploying JupyterHub with Kubernetes on OpenStack](https://blog.jupyter.org/how-to-deploy-jupyterhub-with-kubernetes-on-openstack-f8f6120d4b1): a tutorial on the official Jupyter blog;
