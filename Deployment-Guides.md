@@ -29,6 +29,8 @@ Recipes for deploying Jupyter installations:
 - [JupyterHub on Hadoop](https://jcrist.github.io/jupyterhub-on-hadoop/index.html)
 - [JupyterHub on GCloud](https://github.com/DigiKlausur/jupyterhub-on-gcloud): Jupyterhub deployment on Google cloud engine for teaching; *"configs to deploy JupyterHub for teaching on Google Cloud Engine capable of handling 50 to 60 students. It uses systemd spawner to spawn users. However, due to unreliability of a single server running JupyterHub, we are switching to Kubernetes. This deployment is useful for small class consisting of maximum 50-60 students"*;
 - [Binderhub on Azure](https://github.com/alan-turing-institute/binderhub-deploy) from Alan Turing Institute
+- [Vagrant Testing Environment for Jupyterhub CAS Authenticator](https://github.com/cwaldbieser/vagrant_jhub_cas_test_env): example of using Vagrant to bring up JupyterHub in a VM with a particular auth setup;
+
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
