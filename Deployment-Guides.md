@@ -27,7 +27,7 @@ Recipes for deploying Jupyter installations:
 - [add SSL with Let's Encrypt](https://janakiev.com/blog/jupyter-notebook-server/) to the mix...
 - [JupyterHub on Hadoop](https://jcrist.github.io/jupyterhub-on-hadoop/index.html)
 - [JupyterHub on Google Cloud](https://docs.google.com/presentation/d/1ELYepgptS7LcpBwjrotPRcQENr_WlxX0eQaBvzZonxs/edit)
-
+- [Binderhub on Azure](https://github.com/alan-turing-institute/binderhub-deploy) from Alan Turing Institute
 
 | Deployment  | Size  | Examples  |
 |---|---|---|
