@@ -15,7 +15,7 @@ Maybe also a table for configurators, eg [lean-data-science/jupyterlab-configura
 | [SeaDude/Azure-JupyterHub](https://github.com/SeaDude/Azure-JupyterHub)  |  JupyterHub+nginx |   | |  Manual | Azure  |   | Nov 18 |
 |  [esa-esdl/jupyterhub-deploy](https://github.com/esa-esdl/jupyterhub-deploy) |  JupyterHub | | Reference deployment  |    Docker | |  | Jun 18 |
 |  [esa-esdl/jupyterhub-k8s](https://github.com/esa-esdl/jupyterhub-k8s) | JupyterHub | JupyterHub deployment for ESDL project |  Project deployment | Manual  |   Google Cloud | Uses Kubernetes; main focus is project customisation | Nov 18 |
-|  [esa-esdl/jupyterhub-swarm](https://github.com/esa-esdl/jupyterhub-swarm) |  | |  Reference deployment  | Docker+Docker Swarm   |  |   | Nov 18 |
+|  [esa-esdl/jupyterhub-swarm](https://github.com/esa-esdl/jupyterhub-swarm) |  | |  Reference deployment  | Docker+Docker Swarm   |  |   | Apr 19 |
 |  [ProfessorKazarinoff/jupyterhub-engr114](https://github.com/ProfessorKazarinoff/jupyterhub-engr114) | JupyterHub+nginx+SSL |   |   | Manual | Digital Ocean | ENGR114 Winter 2018  | Nov 18 |
 |  [ProfessorKazarinoff/jupyterhub-svr](https://github.com/ProfessorKazarinoff/jupyterhub-svr) |  JupyterHub+nginx | |  Course  | Manual |  Digital Ocean |   | Nov 18|
 |  [DigiKlausur/jupyterhub-on-gcloud](https://github.com/DigiKlausur/jupyterhub-on-gcloud) | JupyterHub  |   |   | Manual  |  Google Cloud |   | Oct 18 |
