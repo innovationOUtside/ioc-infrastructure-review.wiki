@@ -11,6 +11,7 @@ Recipes for deploying Jupyter installations:
 - [Jupyterhub/nbgrader reference implementation](https://github.com/jupyterhub/jupyterhub-deploy-teaching)  [*incomplete*... you still need to "just know" how to complete some of the admin steps...]
 - [Run Jupyter Notebook behind a nginx reverse proxy subpath](https://nathan.vertile.com/blog/2017/12/07/run-jupyter-notebook-behind-a-nginx-reverse-proxy-subpath/) *(when I tried this, the original login did not seem to appear down the path? Running at `/` base level rather than down the `/groot` path did work okay*)
 - [Configuration of Jupyterhub on AWS](https://github.com/jamesfolberth/stem-camp-deploy): *"configuration of Jupyterhub, Docker containers for Jupyter notebook instances, and NFS mounted home partitions for the Northrop Grumman STEM Camp - Data Science Track (25 students using Jupyter notebooks in a week-long Introduction to Data Science Summer camp)"*;
+- [A take on Zero-to-JupyterHub with Kubernetes using a very specific tech stack](https://github.com/parente/z2jh-aws) (Mac);
 - AWS
   - [Installing JupyterHub on Amazon AWS](http://labs.edina.ac.uk/blog/ben-butchart/installing-jupyterhub-amazon-aws) (Edina Labs blog post)
   - [Running Jupyter notebooks on AWS](https://www.guru99.com/jupyter-notebook-aws-docker.html) (blog post)
