@@ -41,6 +41,9 @@ Recipes for deploying Jupyter installations:
 | [The Littlest JupyterHub](https://the-littlest-jupyterhub.readthedocs.io/en/latest/index.html)  | Small (10s)  |   |
 |  [Deploying a Containerized Jupyterhub Server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/) |  Medium (100s) |   |
 
+## Tools
+
+- [HubPloy](https://hubploy.readthedocs.io/en/latest/): "a suite of commandline tools & a python library for continuous deployment of JupyterHub on Kubernetes (with Zero to JupyterHub)"; 1) image builder to build images when required; 2) helm wrapper to deploy helm when required.
 
 TH:
 
