@@ -33,6 +33,7 @@ Recipes for deploying Jupyter installations:
 - [Binderhub on Azure](https://github.com/alan-turing-institute/binderhub-deploy) from Alan Turing Institute
 - And Another from the Turing Institute, this [Zero to BinderHub](https://github.com/alan-turing-institute/the-turing-way/blob/master/workshops/build-a-binderhub/workshop-presentations/zero-to-binderhub.md) guide;
 - [Vagrant Testing Environment for Jupyterhub CAS Authenticator](https://github.com/cwaldbieser/vagrant_jhub_cas_test_env): example of using Vagrant to bring up JupyterHub in a VM with a particular auth setup;
+- [JupyterLab on Oracle Cloud](https://gianniceresa.com/2019/12/jupyter-sandbox-in-an-oracle-cloud-compute-instance/)
 
 
 | Deployment  | Size  | Examples  |
